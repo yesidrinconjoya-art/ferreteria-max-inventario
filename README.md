@@ -45,6 +45,8 @@ Flujo: **Vista → Servicio → DAO → JDBC → PostgreSQL**
 
 ## Estándares de codificación aplicados
 
+Estándar definido para el proyecto: **Oracle Code Conventions for the Java Programming Language** (complementado con la guía *Google Java Style* para formato: indentación de 4 espacios, llaves en la misma línea, una clase pública por archivo). Para la base de datos se usa *snake_case* en minúsculas.
+
 | Elemento   | Convención | Ejemplos |
 |------------|------------|----------|
 | Paquetes   | minúsculas, dominio invertido | `co.ferreteriamax.inventario.dao.impl` |
